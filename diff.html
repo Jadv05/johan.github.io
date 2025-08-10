@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diseño Página</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: white;
+    }
+
+    .header {
+        background-color: red;
+        height: 200px;
+        position: relative;
+        border-bottom-left-radius: 50% 20%;
+        border-bottom-right-radius: 50% 20%;
+    }
+
+    .content {
+        background-color: white;
+        width: 200px;
+        height: 200px;
+        border-radius: 10px;
+        position: absolute;
+        top: 120px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .content img {
+        max-width: 100%;
+        max-height: 100%;
+        border-radius: 10px;
+    }
+</style>
+</head>
+<body>
+
+    <div class="header"></div>
+
+    <div class="content">
+        <img src="WhatsApp Image 2025-08-09 at 21.46.25.jpeg" alt="Imagen central">
+    </div>
+
+</body>
+</html>
